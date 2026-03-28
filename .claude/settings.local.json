@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(timeout 5 npx ts-node:*)",
+      "Bash(timeout 8 npx ts-node:*)",
+      "Bash(timeout 10 npx ts-node:*)",
+      "Bash(npx tsc:*)",
+      "Bash(timeout 12 npx ts-node:*)",
+      "Bash(npx ts-node:*)",
+      "WebFetch(domain:developer-lostark.game.onstove.com)",
+      "Bash(npm install:*)",
+      "Bash(node:*)",
+      "Bash(xargs wc:*)",
+      "Bash(tasklist:*)",
+      "Bash(rm:*)"
+    ]
+  }
+}
